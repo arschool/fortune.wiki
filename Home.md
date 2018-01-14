@@ -6,3 +6,22 @@
 ## デモページ
 [デモページ](https://arschool.github.io/fortune/index.html)
 （スマホで見てください）
+
+# 画面イメージ
+<img src="wiki/images/home/introduction.png" alt="" width="25%">
+<img src="wiki/images/home/home.png" alt="" width="25%">
+<img src="wiki/images/home/daikichi.png" alt="" width="25%">
+<img src="wiki/images/home/daikyo.png" alt="" width="25%">
+
+# 学習のステップ
+## [[Step#1. 変数の変更「おみくじを設定しよう」]]
+まずは吉か凶のどちらかがでるアプリを作ってみましょう。
+
+## [[Step#2. 機能の複製「おみくじの中身をふやそう」]]
+おみくじの中身を増やすことができます。大吉〜大凶までいろいろ出るようにしてあ遊びましょう。
+
+## [[Step#3. 機能の変更「アニメーションをつけよう」]]
+すぐ結果が出てしまっては面白くありません。画像の変更と時間での繰り返し、一定時間待つ関数を使ってアニメーションを作りましょう。
+
+## [[おまけ 確率を変えよう]]
+おみくじの結果の出やすさに偏りをつけましょう。時間があればチャレンジ！
