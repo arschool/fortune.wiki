@@ -23,12 +23,12 @@
 おみくじアプリ  
   
 ### トップ画面
-<img src="wiki/images/step1/top.png" alt="" width="25%">
+<img src="images/step1/top.png" alt="" width="25%">
   
   
 ### 結果画面
-<img src="wiki/images/step1/kichi.png" alt="" width="25%">
-<img src="wiki/images/step1/kyo.png" alt="" width="25%">
+<img src="images/step1/kichi.png" alt="" width="25%">
+<img src="images/step1/kyo.png" alt="" width="25%">
   
   
   
